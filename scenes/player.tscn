@@ -2,9 +2,15 @@
 
 [ext_resource type="Texture2D" uid="uid://1jfhsmptli7x" path="res://assets/player/small-purple-fighter.png" id="1_3vyb7"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tuyoq"]
+radius = 16.0
+height = 38.0
+
 [node name="Player" type="CharacterBody2D" unique_id=1736108658]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1394812403]
 texture = ExtResource("1_3vyb7")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1926127001]
+position = Vector2(0, 1)
+shape = SubResource("CapsuleShape2D_tuyoq")
