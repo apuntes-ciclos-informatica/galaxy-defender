@@ -18,3 +18,10 @@ func _physics_process(_delta: float) -> void:
 
 	# Aplicar el movimiento
 	move_and_slide()
+
+	# Obtener el tamaño de la pantalla
+	var screen_size = get_viewport_rect().size
+
+	# Limitar la posición de la nave
+	position.x = clampf(position.x, 20.0, screen_size.x - 20.0)
+	position.y = clampf(position.y, 27.0, screen_size.y - 27.0)
