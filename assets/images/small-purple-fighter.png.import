@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://1jfhsmptli7x"
-path="res://.godot/imported/small-purple-fighter.png-c67953a3dfa172116dbd0c8252190123.ctex"
+path="res://.godot/imported/small-purple-fighter.png-7ed39a6231d074154d50f57c05bb4ab3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/player/small-purple-fighter.png"
-dest_files=["res://.godot/imported/small-purple-fighter.png-c67953a3dfa172116dbd0c8252190123.ctex"]
+source_file="res://assets/images/small-purple-fighter.png"
+dest_files=["res://.godot/imported/small-purple-fighter.png-7ed39a6231d074154d50f57c05bb4ab3.ctex"]
 
 [params]
 
